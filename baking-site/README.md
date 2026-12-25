@@ -1,4 +1,4 @@
-# First Batch Baking
+# Mike’s Favorite Sweets
 
 A website that teaches basic cookies and banana bread, with room for videos,
 photos and ads. It is plain HTML: open `index.html` in a browser to see it.
@@ -39,7 +39,7 @@ Never click your own ads: Google closes accounts for that.
 
 ## Good to know
 
-- To rename the site, replace "First Batch Baking" in the `.html` files.
+- To rename the site, replace "Mike’s Favorite Sweets" in the `.html` files.
 - For Google recipe results, add an `"image"` line with the full web address of
   a real photo to the recipe data near the top of each recipe page.
 - Bake both recipes yourself before publishing them.
